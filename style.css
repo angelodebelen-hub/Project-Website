@@ -1,0 +1,311 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f0ea;
+    color: #151b20;
+}
+
+/* HEADER */
+header {
+    background: #10151b;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header span {
+    color: #36c9b0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #36c9b0;
+}
+
+/* PAGE NAVIGATION */
+.page {
+    display: none;
+    min-height: 70vh;
+}
+
+.page.active {
+    display: block;
+}
+
+/* HOME */
+.hero {
+    background: #10151b;
+    color: white;
+    padding: 120px 8%;
+    min-height: 430px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+button {
+    background: #36c9b0;
+    color: #10151b;
+    border: none;
+    padding: 13px 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #28a991;
+}
+
+.home-intro {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    padding: 60px 20px 35px;
+}
+
+.section-heading h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+/* ARTIST CARDS */
+.artist-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px 8% 70px;
+}
+
+.artist-card {
+    background: white;
+    width: 280px;
+    padding-bottom: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.artist-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.artist-card h3,
+.artist-card p,
+.artist-card span {
+    margin: 12px 15px;
+    display: block;
+}
+
+.artist-card span {
+    color: #159b84;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ARTIST PROFILE */
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 10%;
+}
+
+.profile-container img {
+    width: 350px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.profile-info {
+    max-width: 600px;
+}
+
+.profile-info h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.profile-info h3 {
+    color: #159b84;
+    margin-bottom: 30px;
+}
+
+.profile-info h2 {
+    margin-bottom: 12px;
+}
+
+.profile-info p {
+    line-height: 1.7;
+}
+
+.back-button {
+    margin: 30px 8% 0;
+}
+
+/* ABOUT AND CONTACT */
+.about-content {
+    background: white;
+    max-width: 850px;
+    margin: 20px auto 70px;
+    padding: 40px;
+    line-height: 1.8;
+}
+
+/* MUSIC */
+.music-placeholder {
+    text-align: center;
+    background: white;
+    max-width: 700px;
+    margin: 30px auto 70px;
+    padding: 60px 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #10151b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        padding: 30px 8%;
+    }
+
+    .profile-container img {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* MUSIC SHOWCASE */
+
+.music-container {
+    display: flex;
+    justify-content: center;
+    padding: 30px 8% 70px;
+}
+
+.music-card {
+    background: white;
+    width: 100%;
+    max-width: 750px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.music-card h2 {
+    margin-bottom: 10px;
+}
+
+.music-card p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: none;
+    top: 0;
+    left: 0;
+}
+
+.music-description {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.music-card a {
+    display: inline-block;
+    color: #159b84;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.music-card a:hover {
+    text-decoration: underline;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}

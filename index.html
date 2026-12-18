@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Island Sound | Saipan Artists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>ISLAND <span>SOUND.</span></h2>
+
+        <nav>
+            <a href="#" onclick="showPage('home')">Home</a>
+            <a href="#" onclick="showPage('artists')">Artists</a>
+            <a href="#" onclick="showPage('about')">About</a>
+            <a href="#" onclick="showPage('music')">Music</a>
+            <a href="#" onclick="showPage('contact')">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <p>SAIPAN • NORTHERN MARIANA ISLANDS</p>
+            <h1>LOCAL TALENT.<br>ISLAND SOUND.</h1>
+            <p>Discover the music and creativity of local artists.</p>
+
+            <button onclick="showPage('artists')">
+                Explore Artists
+            </button>
+        </div>
+
+        <div class="home-intro">
+            <h2>Welcome to Island Sound</h2>
+            <p>
+                Discover the voices, stories, and creativity
+                of talented musicians throughout Saipan.
+            </p>
+        </div>
+    </section>
+
+    <!-- ARTISTS PAGE -->
+    <section id="artists" class="page">
+        <div class="section-heading">
+            <h1>Featured Artists</h1>
+            <p>Meet the talent behind the music.</p>
+        </div>
+
+        <div class="artist-container">
+
+            <div class="artist-card" onclick="showArtist('artist1')">
+                <img src="ArtistImage1.jpg" alt="Artist One">
+                <h3>Jordan Paradise</h3>
+                <p>Hip-Hop / Rap</p>
+                <span>View Biography →</span>
+            </div>
+
+            <div class="artist-card" onclick="showArtist('artist2')">
+                <img src="ArtistImage2.jpg" alt="Artist Two">
+                <h3>Kc Deleon Guerrero</h3>
+                <p>Reggae/Folk-pop</p>
+                <span>View Biography →</span>
+            </div>
+
+            <div class="artist-card" onclick="showArtist('artist3')">
+                <img src="ArtistImage3.jpg" alt="Artist Three">
+                <h3>Netty Cee</h3>
+                <p>Island Music</p>
+                <span>View Biography →</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ARTIST BIOGRAPHY PAGE -->
+    <section id="artist-profile" class="page">
+
+        <button class="back-button" onclick="showPage('artists')">
+            ← Back to Artists
+        </button>
+
+        <div class="profile-container">
+            <img id="profile-image" src="ArtistImage1.jpg" alt="Artist portrait">
+
+            <div class="profile-info">
+                <p>MEET THE ARTIST</p>
+                <h1 id="profile-name">Jordan Paradise</h1>
+                <h3 id="profile-genre">Music Genre</h3>
+
+                <h2>Biography</h2>
+                <p id="profile-bio">
+                    Jordan Paradise is a talented musician from Saipan, known for his unique blend of hip-hop and island
+                    sounds. With a passion for music that started at a young age, he has captivated audiences with his
+                    energetic performances and heartfelt lyrics. His music reflects the vibrant culture of the Northern
+                    Mariana Islands, and he continues to inspire local artists to pursue their dreams.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section id="about" class="page">
+        <div class="section-heading">
+            <h1>About Island Sound</h1>
+            <p>Giving local music a platform.</p>
+        </div>
+
+        <div class="about-content">
+            <h2>Our Purpose</h2>
+            <p>
+                Island Sound is a platform created to showcase
+                local musicians and independent artists from
+                Saipan and the Northern Mariana Islands.
+                Our goal is to help local talent gain recognition
+                and share their creativity with others. This is a simple webiste to showcase local artists and their
+                music. We hope to inspire and support the local music scene in Saipan.
+            </p>
+        </div>
+    </section>
+
+    <!-- MUSIC PAGE -->
+    <section id="music" class="page">
+
+        <div class="section-heading">
+            <h1>Artist Music Showcase</h1>
+            <p>Discover music from local Saipan artists.</p>
+        </div>
+
+        <div class="music-container">
+
+            <div class="music-card">
+                <h2>Jordan Paradise</h2>
+                <p>Featured Music | Hip-Hop / Rap</p>
+
+
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/GJy8Jv7c70w" title="Artist 01 Featured Music"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <p class="music-description">
+                    One of the most talented artists in Saipan, Jordan Paradise is known for his unique style and
+                    captivating performances. His music blends traditional island sounds with modern hip-hop beats,
+                    creating a fresh and exciting sound that resonates with audiences of all ages.
+                </p>
+
+                <a href="https://www.youtube.com/watch?v=GJy8Jv7c70w&list=OLAK5uy_nwv_DVNWi23tASP4ymMMjxwM51WU2jc6g"
+                    target="_blank" class="youtube-link">
+                    Watch on YouTube →
+
+                </a>
+            </div>
+
+            <div class="music-card">
+
+                <h2>KC Deleon Guerrero</h2>
+                <p>Featured Music | Reggae/Folk-pop</p>
+
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/0pS8gG4zr6M?enablejsapi=1"
+                        title="KC Deleon Guerrero Music"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="music-description">
+                    Notable Songs & Albums
+
+                    • Popular Songs: "Kao Siña Yu Humålum,"
+                    "Kuanto Na La'go," "Saipan," "Chamorrita Girl,"
+                    "Esti Na Chamorro," and "Lalahen Chamorro."
+
+                    • Albums & Releases: Bonito Na Haane (2006),
+                    Kerida Nangga Yu (2006), Memories (2000),
+                    Famagu'on Eskuela (2000), Hagu I Langhet-Tu (2000),
+                    Ha'anen Kasamiento, and Munga Hinalang.
+                </p>
+                <a href="https://www.youtube.com/embed/0pS8gG4zr6M?enablejsapi=1" target="_blank" class="youtube-link">
+                    Watch on YouTube →
+
+                </a>
+            </div>
+            <div class="music-card">
+
+                <h2>Netty Cee</h2>
+                <p>Featured Music | Island Music/Rap</p>
+
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/watch?v=QkGVW5T73Y0" title="Netty Cee Music"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                </div>
+                <p class="music-description">
+                    Antonette “Netty Cee” Castro is a Saipan-based rapper, special education teacher and content
+                    creator. She writes music about her personal experiences, island identity and CHamoru heritage. She
+                    often mixes English and CHamoru in her songs, focusing on language revitalization, resilience, and
+                    life in the Marianas.
+                </p>
+                <a href="https://www.youtube.com/watch?v=QkGVW5T73Y0" target="_blank" class="youtube-link">
+                    Watch on YouTube →
+
+                </a>
+            </div>
+
+            </a>
+        </div>
+        </div>
+
+    </section>
+    <!-- CONTACT PAGE -->
+    <section id="contact" class="page">
+        <div class="section-heading">
+            <h1>Contact Us</h1>
+            <p>Connect with Island Sound.</p>
+        </div>
+
+        <div class="about-content">
+            <h2>Get in Touch</h2>
+            <p>Email: angelo.debelen@my.marianas.edu</p>
+            <p>Phone Number: (670) 123-4567</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Island Sound | Saipan, CNMI 96950</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
